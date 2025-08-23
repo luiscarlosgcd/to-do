@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36127.28 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LC.ToDo.Dominio", "LC.ToDo.Dominio\LC.ToDo.Dominio.csproj", "{A680DA50-17B5-4AA4-9F5F-60D1D42083D2}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LC.ToDo.API", "LC.ToDo.API\LC.ToDo.API.csproj", "{BFCD5F32-83E9-4BAA-848F-AA6ADC8F1779}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{A680DA50-17B5-4AA4-9F5F-60D1D42083D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A680DA50-17B5-4AA4-9F5F-60D1D42083D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A680DA50-17B5-4AA4-9F5F-60D1D42083D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BFCD5F32-83E9-4BAA-848F-AA6ADC8F1779}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFCD5F32-83E9-4BAA-848F-AA6ADC8F1779}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFCD5F32-83E9-4BAA-848F-AA6ADC8F1779}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFCD5F32-83E9-4BAA-848F-AA6ADC8F1779}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

@@ -1,3 +1,5 @@
+using LC.ToDo.API.Extensions;
+
 namespace LC.ToDo.API
 {
     public class Program
@@ -5,6 +7,8 @@ namespace LC.ToDo.API
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
+
+            var configuration = builder.Configuration.ObtenerConfiguracion();
 
             // Add services to the container.
             builder.Services.AddAuthorization();
