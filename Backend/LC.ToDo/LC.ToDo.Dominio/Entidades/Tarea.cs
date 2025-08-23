@@ -12,7 +12,7 @@ namespace LC.ToDo.Dominio.Entidades
         public Prioridad Prioridad { get; set; }
         public DateTime FechaCreacion { get; set; }
         public DateTime FechaActualizacion { get; set; }
-        public DateTime FechaLimite { get; set; } // Entrega
+        public DateTime FechaLimite { get; set; } // Fecha de entrega
         protected Tarea() { }
     }
 }
